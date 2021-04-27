@@ -21,4 +21,6 @@ web: gunicorn SQS_COE.wsgi
 % git commit -m "Added Procfile and requirements.txt"
 	   
 % git push heroku master
+
+% heroku open
 ```
