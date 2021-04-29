@@ -1,4 +1,4 @@
-% pip3 list
+$ pip3 list
 ```
 Package    Version
 ---------- -------
@@ -8,4 +8,13 @@ pip        21.1
 pytz       2021.1
 setuptools 56.0.0
 sqlparse   0.4.1
+```
+
+```
+$ python -m django --version
+$ django-admin startproject my_project
+$ python manage.py runserver 8080
+$ python manage.py startapp polls
+
+
 ```
