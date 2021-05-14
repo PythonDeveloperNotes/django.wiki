@@ -6,6 +6,11 @@ python3 manage.py makemigrations App_Books
 python3 manage.py migrate
 ```
 
+### Create Super User
+```
+python3 manage.py createsuperuser
+```
+
 ### Reverse Migration
 ```
 python3 manage.py migrate App_Books 0002 (reverse)
@@ -18,11 +23,6 @@ pip3 install django-reset-migrations
 python3 manage.py migrate --fake-initial
 python3 manage.py migrate --fake
 python3 manage.py migrate --fake App_Books zero
-```
-
-### Create Super User
-```
-python3 manage.py createsuperuser
 ```
 
 ## References
