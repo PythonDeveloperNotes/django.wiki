@@ -14,7 +14,6 @@ sqlparse   0.4.1
 $ python3 -m django --version
 $ django-admin startproject my_project
 $ python3 manage.py startapp App_MyApp
+$ python3 manage.py runserver
 $ python3 manage.py runserver 8080
-
-
 ```
