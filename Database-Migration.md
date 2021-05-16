@@ -25,6 +25,15 @@ python3 manage.py migrate --fake
 python3 manage.py migrate --fake App_Books zero
 ```
 
+## Error: django.db.migrations.exceptions.InconsistentMigrationHistory
+1. delete all migration 000x.py
+1. Delete Sqlite
+1. Delete current database in MySql (drop database zhamri_db)
+```
+python3 manage.py makemigrations
+python3 manage.py migrate
+```
+
 ## References
 1. https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html
 1. https://docs.djangoproject.com/en/3.2/topics/migrations/
