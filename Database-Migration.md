@@ -30,8 +30,9 @@ python3 manage.py migrate --fake App_Books zero
 1. Delete Sqlite
 1. Delete current database in MySql (drop database zhamri_db)
 ```
-python3 manage.py makemigrations
-python3 manage.py migrate
+$ python3 manage.py makemigrations
+$ python3 manage.py migrate
+$ python3 manage.py createsuperuser
 ```
 
 ## References
